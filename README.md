@@ -27,6 +27,9 @@ Selecione o arquivo do script (.jsx ou .jsxbin).
 Na janela do sistema, segure a tecla Ctrl (Windows) ou Cmd (Mac) para selecionar as imagens desejadas e confirme.
 
 Aguarde a finalização do processo e clique em OK na mensagem de confirmação.
+Download
+https://github.com/Glaycon/ScriptImporta-oemLoteparaAdobePhotoshop/blob/main/SelecionarVariasImagens.jsx
+
 
 Créditos e Licença
 Autor: Glaycon Oliveira
